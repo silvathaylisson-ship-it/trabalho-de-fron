@@ -1,0 +1,277 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #08090e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* BARRA SUPERIOR */
+
+.barra-topo {
+    background-color: #10121b;
+    height: 95px;
+    border-bottom: 1px solid #292929;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.barra-topo p {
+    color: #a8bfd8;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* ÁREA DE CONTATO */
+
+.contato {
+    width: 90%;
+    margin: 70px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+}
+
+/* LOGO */
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.logo h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d4a64b;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+/* TÍTULOS */
+
+.coluna h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* INFORMAÇÕES */
+
+.informacao p {
+    color: #a8bfd8;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.informacao span {
+    color: #d4a64b;
+}
+
+.endereco {
+    margin-left: 22px;
+}
+
+/* ESPAÇO GAMER */
+
+.aviso-local {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #10121b;
+    border: 1px solid #35302a;
+}
+
+.aviso-local span {
+    font-size: 25px;
+}
+
+.aviso-local h3 {
+    color: #d4a64b;
+    margin: 15px 0;
+}
+
+.aviso-local p {
+    color: #a8bfd8;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* HORÁRIOS */
+
+.horarios {
+    width: 100%;
+}
+
+.linha-horario {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #20212a;
+    padding: 13px 0;
+    font-size: 12px;
+}
+
+.linha-horario span {
+    color: #c7d0dc;
+}
+
+.linha-horario strong {
+    color: #d4a64b;
+    white-space: nowrap;
+}
+
+.linha-horario .fechado {
+    color: #526078;
+}
+
+/* WHATSAPP */
+
+.agendamento-whatsapp {
+    display: block;
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid #35302a;
+    color: #d4a64b;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.agendamento-whatsapp:hover {
+    background-color: #171820;
+}
+
+/* EMAIL */
+
+.email {
+    margin-top: 28px;
+}
+
+.email h3 {
+    margin-bottom: 20px;
+}
+
+.email p {
+    color: #a8bfd8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* LINKS RÁPIDOS */
+
+.links {
+    display: flex;
+    flex-direction: column;
+}
+
+.links a {
+    text-decoration: none;
+    color: #a8bfd8;
+    font-size: 13px;
+    padding: 11px 0;
+    border-bottom: 1px solid #20212a;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #d4a64b;
+    padding-left: 8px;
+}
+
+/* REDES SOCIAIS */
+
+.redes {
+    margin-top: 30px;
+}
+
+.redes h3 {
+    margin-bottom: 20px;
+}
+
+.icones-redes {
+    display: flex;
+    gap: 12px;
+}
+
+.icones-redes a {
+    width: 43px;
+    height: 43px;
+    border: 1px solid #51432c;
+    color: #d4a64b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.icones-redes a:hover {
+    background-color: #d4a64b;
+    color: #08090e;
+}
+
+/* BOTÃO AGENDAR */
+
+.botao-agendar {
+    display: block;
+    margin-top: 25px;
+    padding: 17px;
+    background-color: #d4a64b;
+    color: #08090e;
+    text-align: center;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.botao-agendar:hover {
+    background-color: white;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #292929;
+    color: #888;
+    font-size: 12px;
+}
+
+footer p:last-child {
+    color: #d4a64b;
+}
+
+/* RESPONSIVIDADE */
+
+@media screen and (max-width: 850px) {
+
+    .contato {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .contato {
+        grid-template-columns: 1fr;
+        width: 85%;
+        margin: 40px auto;
+    }
+
+    .barra-topo {
+        height: 55px;
+    }
+
+}
